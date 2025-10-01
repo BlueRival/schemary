@@ -9,14 +9,14 @@ This library, as far as I can tell, is the only maintained tool of its kind on N
 
 Less than 200k unpacked
 
-## Major Release: v1.x
+## Major Release: v3.x
 
 Schemary has been completely rewritten from the ground up!
 
 After over 10 years as a pre-v1 library, **version 1.x** represents a total overhaul with dramatically expanded
 capabilities.
 
-Note: there is no upgrade path as there is no overlap in the APIs between v0.x and v1.x.
+Note: there is no upgrade path as there is no overlap in the APIs between v0.x versions and versions >= v1.x.
 
 ## What Makes Schemary Special
 
@@ -26,6 +26,13 @@ Note: there is no upgrade path as there is no overlap in the APIs between v0.x a
 - **Schema Transformation**: Shift data between different object shapes while preserving encoding
 - **Immutable Operations**: All operations return new data without side effects
 - **High Performance**: Compiled mapping plans for efficient repeated transformations
+
+## Zod Dependency
+
+Schemary hooks deep into Zod's type system to provide a powerful and flexible API on top of Zod powerful schema system.
+The Zod interfaces used often change from major version to major version. In an attempt to keep parity with Zod, version
+timelines, Schemary version vY will always use the latest Zod vY. While the patch and revision numbers will nearly never
+align, the major version will always be aligned with the specific Zod version used by that version of Schemary.
 
 ## Installation
 
